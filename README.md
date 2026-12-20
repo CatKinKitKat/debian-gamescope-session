@@ -40,8 +40,11 @@ writes `/etc/sddm.conf.d/zz-steamos-autologin.conf` (only `Session=`).
 `lintian` is clean apart from the placeholder ITP bug number.
 
 ## Known limitations
-- KWallet cannot unlock under SDDM autologin (no password reaches PAM); Chromium
-  can hang on the wallet prompt. Same on SteamOS, Bazzite and CachyOS.
+- KWallet cannot unlock under SDDM autologin (no password reaches PAM), so
+  Chromium-based browsers can hang on the wallet prompt. Bazzite ships
+  `[Wallet] Enabled=false` in /etc/skel and SteamOS users do the same; this
+  package does not touch user wallet settings. Alternative: autologin only into
+  Game Mode and reach Plasma through the greeter.
 - Package is `contrib` because `steam-installer` is in contrib.
 - `steamos-update`, `steamos-select-branch`, `jupiter-biosupdate` are ChimeraOS
   specific and shipped unchanged (they exit harmlessly elsewhere).
