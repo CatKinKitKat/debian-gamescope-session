@@ -1,0 +1,50 @@
+Source: gamescope-session
+Section: contrib/misc
+Priority: optional
+Maintainer: FIXME Your Name <you@example.org>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://github.com/ChimeraOS/gamescope-session
+Vcs-Browser: https://salsa.debian.org/FIXME/gamescope-session
+Vcs-Git: https://salsa.debian.org/FIXME/gamescope-session.git
+
+Package: gamescope-session-plus
+Architecture: all
+Depends: ${misc:Depends},
+         dbus-bin,
+         dbus-user-session,
+         gamescope (>= 3.14),
+         systemd,
+Recommends: mangohud,
+Description: session launcher framework for Gamescope game-mode sessions
+ gamescope-session-plus starts Gamescope as a standalone Wayland session and
+ runs a client (for example Steam Big Picture) inside it, in the style of the
+ SteamOS "Game Mode".
+ .
+ This package contains the generic launcher script, its systemd user unit and
+ device quirks. Concrete sessions are provided by other packages, such as
+ gamescope-session-steam.
+
+Package: gamescope-session-steam
+Architecture: all
+Depends: ${misc:Depends},
+         gamescope-session-plus (= ${source:Version}),
+         pkexec,
+         python3,
+         qdbus-qt6,
+         steam-installer | steam-launcher,
+Recommends: mangohud,
+            polkitd,
+            sddm,
+            steam-devices,
+Description: Steam Big Picture (Game Mode) session for Gamescope
+ This package adds a "Steam Big Picture" Wayland session to the display
+ manager that runs the Steam client in Gamescope's Steam Deck style
+ interface, using gamescope-session-plus.
+ .
+ It also ships steamos-session-select, which Steam calls for "Switch to
+ Desktop", and a small polkit-protected helper that changes the next
+ automatic SDDM login session between Game Mode and Plasma. See
+ /usr/share/doc/gamescope-session-steam/README.Debian for how to enable
+ automatic login into Game Mode.

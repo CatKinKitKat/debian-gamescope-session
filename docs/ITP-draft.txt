@@ -1,0 +1,15 @@
+Package: wnpp
+Severity: wishlist
+Owner: FIXME Your Name <you@example.org>
+
+* Package name    : gamescope-session
+  Version         : 0~git20260106.73d2da8-1
+  Upstream Author : ChimeraOS contributors
+* URL             : https://github.com/ChimeraOS/gamescope-session
+* License         : Expat (MIT)
+  Programming Lang: Shell
+  Description     : SteamOS-style Game Mode session built on Gamescope
+
+ Provides gamescope-session-plus (generic launcher) and
+ gamescope-session-steam (Steam Big Picture session plus Plasma switching).
+ Section contrib because steam-installer is in contrib.

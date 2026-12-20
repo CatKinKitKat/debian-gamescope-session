@@ -1,0 +1,15 @@
+#!/bin/bash
+# Root helper (run via pkexec): choose the next SDDM autologin session.
+# Accepts only the two known sessions and writes a dedicated drop-in; it
+# never edits the administrator's own SDDM configuration.
+set -e
+case "${1:-}" in
+  plasma|plasma.desktop) S=plasma ;;
+  gamescope|gamescope-session-steam|gamescope-session-steam.desktop) S=gamescope-session-steam ;;
+  *) echo "usage: $0 plasma|gamescope" >&2; exit 2 ;;
+esac
+[ -f "/usr/share/wayland-sessions/$S.desktop" ] || { echo "missing session $S" >&2; exit 3; }
+D=/etc/sddm.conf.d
+mkdir -p "$D"
+printf '[Autologin]\nSession=%s\n' "$S" > "$D/zz-steamos-autologin.conf.tmp"
+mv -f "$D/zz-steamos-autologin.conf.tmp" "$D/zz-steamos-autologin.conf"

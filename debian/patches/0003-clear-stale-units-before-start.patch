@@ -1,0 +1,21 @@
+Description: Stop and reset stale session units before starting
+ Avoids leftovers from a session that was killed (idea from the CachyOS
+ start-gamescope-session script).
+Author: gonca
+Forwarded: no
+---
+diff --git a/usr/bin/gamescope-session-plus b/usr/bin/gamescope-session-plus
+index cf2a7a8..b05aaee 100755
+--- a/usr/bin/gamescope-session-plus
++++ b/usr/bin/gamescope-session-plus
+@@ -18,6 +18,10 @@ systemctl --user set-environment XDG_DESKTOP_PORTAL_DIR=""
+ # Remove these as they prevent gamescope-session-plus from starting correctly
+ systemctl --user unset-environment DISPLAY XAUTHORITY
+ 
++# Clear leftovers from a previous session (stale or failed units)
++systemctl --user stop "gamescope-session-plus@${CLIENT}.service" 2>/dev/null
++systemctl --user reset-failed 2>/dev/null
++
+ # If this shell script is killed then stop gamescope-session-plus
+ trap "systemctl --user stop gamescope-session-plus@${CLIENT}.service" HUP INT TERM
+ 

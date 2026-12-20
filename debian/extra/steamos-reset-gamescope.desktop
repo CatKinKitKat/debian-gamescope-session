@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Reset next session to Game Mode
+Exec=/usr/bin/pkexec /usr/lib/steamos/steam-set-session gamescope
+OnlyShowIn=KDE;
+NoDisplay=true
+X-KDE-autostart-phase=2

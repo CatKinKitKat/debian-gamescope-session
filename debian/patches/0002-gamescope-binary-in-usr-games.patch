@@ -1,0 +1,19 @@
+Description: Look for gamescope in /usr/games
+ Debian installs gamescope in /usr/games, not /usr/bin.
+ GAMESCOPE_BIN still overrides this.
+Author: gonca
+Forwarded: not-needed
+---
+diff --git a/usr/share/gamescope-session-plus/gamescope-session-plus b/usr/share/gamescope-session-plus/gamescope-session-plus
+index 43b15bf..ddda2d0 100755
+--- a/usr/share/gamescope-session-plus/gamescope-session-plus
++++ b/usr/share/gamescope-session-plus/gamescope-session-plus
+@@ -28,7 +28,7 @@ get_gamescope_binary() {
+ 	if [ -n "$GAMESCOPE_BIN" ]; then
+ 		echo $GAMESCOPE_BIN
+ 	else
+-		echo "/usr/bin/gamescope"
++		echo "/usr/games/gamescope"
+ 	fi
+ }
+ 

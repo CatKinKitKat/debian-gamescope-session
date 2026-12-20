@@ -1,0 +1,39 @@
+gamescope-session-steam for Debian
+==================================
+
+Select "Steam Big Picture" in the display manager's session menu to start
+Game Mode.
+
+Automatic login into Game Mode (optional, SDDM)
+-----------------------------------------------
+Create /etc/sddm.conf.d/autologin.conf:
+
+    [Autologin]
+    User=YOURUSER
+    Session=gamescope-session-steam
+    Relogin=true
+
+Test with automatic login off first (Relogin=false, no User=) and pick the
+session at the greeter, so a broken setup cannot lock you out of the graphical
+login. To recover, switch to a text console (Ctrl+Alt+F3), log in, and run
+"sudo systemctl stop sddm", then fix the file.
+
+Switching
+---------
+Steam's "Switch to Desktop" runs /usr/bin/steamos-session-select, which calls
+/usr/lib/os-session-select. That uses pkexec on /usr/lib/steamos/steam-set-session
+(polkit action org.debian.gamescope-session.set-session) to write
+/etc/sddm.conf.d/zz-steamos-autologin.conf, then ends the session. Under KDE, an
+autostart entry (/etc/xdg/autostart/steamos-reset-gamescope.desktop) sets the
+next login back to Game Mode.
+
+Executable locations
+--------------------
+Debian installs gamescope and steam in /usr/games. The launcher uses
+/usr/games/gamescope by default; set GAMESCOPE_BIN in
+~/.config/environment.d/*.conf to override it. Set OUTPUT_CONNECTOR there too
+for desktops (the default is for laptop panels), for example DP-1.
+
+Upstream scripts that are specific to ChimeraOS (steamos-update,
+steamos-select-branch, jupiter-biosupdate) are shipped as upstream provides
+them and do nothing useful outside of ChimeraOS.

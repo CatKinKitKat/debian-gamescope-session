@@ -1,0 +1,6 @@
+# Steam calls these helpers by this fixed path through pkexec.
+gamescope-session-steam: subdir-in-usr-bin [usr/bin/steamos-polkit-helpers/]
+# Sourced configuration snippet for gamescope-session-plus, not executed.
+gamescope-session-steam: script-not-executable [usr/share/gamescope-session-plus/sessions.d/steam]
+# Small helper scripts called by Steam; no manual pages upstream.
+gamescope-session-steam: no-manual-page [usr/bin/*]

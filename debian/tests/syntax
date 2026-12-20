@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+for f in /usr/bin/gamescope-session-plus /usr/bin/export-gpu \
+         /usr/share/gamescope-session-plus/gamescope-session-plus \
+         /usr/bin/steamos-session-select /usr/lib/os-session-select \
+         /usr/lib/steamos/steam-set-session; do
+    bash -n "$f"
+done

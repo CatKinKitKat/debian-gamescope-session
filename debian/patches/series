@@ -1,0 +1,5 @@
+0001-use-bash-shebang.patch
+0002-gamescope-binary-in-usr-games.patch
+0003-clear-stale-units-before-start.patch
+0004-fix-interpreter-paths.patch
+0005-env-path.patch

@@ -1,0 +1,3 @@
+# Alias of gamescope-session-steam.desktop; it would show two identical
+# entries in the display manager session list.
+steam/usr/share/wayland-sessions/gamescope-session.desktop

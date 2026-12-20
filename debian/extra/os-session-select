@@ -1,0 +1,12 @@
+#!/bin/bash
+# Hook called by /usr/bin/steamos-session-select (Steam's "Switch to Desktop").
+H=/usr/lib/steamos/steam-set-session
+case "${1:-}" in
+  plasma|desktop)
+    pkexec "$H" plasma
+    steam -shutdown ;;
+  gamescope)
+    pkexec "$H" gamescope
+    qdbus6 org.kde.Shutdown /Shutdown logout 2>/dev/null || loginctl terminate-session "${XDG_SESSION_ID:-}" ;;
+  *) echo "usage: $0 plasma|desktop|gamescope" >&2; exit 1 ;;
+esac

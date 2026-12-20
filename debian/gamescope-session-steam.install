@@ -1,0 +1,9 @@
+steam/usr/bin/* usr/bin
+steam/usr/share/applications/* usr/share/applications
+steam/usr/share/gamescope-session-plus/sessions.d/steam usr/share/gamescope-session-plus/sessions.d
+steam/usr/share/polkit-1/actions/org.chimeraos.update.policy usr/share/polkit-1/actions
+steam/usr/share/wayland-sessions/gamescope-session-steam.desktop usr/share/wayland-sessions
+debian/extra/os-session-select usr/lib
+debian/extra/steam-set-session usr/lib/steamos
+debian/extra/org.debian.gamescope-session.set-session.policy usr/share/polkit-1/actions
+debian/extra/steamos-reset-gamescope.desktop etc/xdg/autostart

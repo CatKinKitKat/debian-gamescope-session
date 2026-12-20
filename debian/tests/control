@@ -1,0 +1,3 @@
+Tests: syntax
+Depends: gamescope-session-plus, gamescope-session-steam
+Restrictions: superficial
