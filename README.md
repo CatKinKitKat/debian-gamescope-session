@@ -43,8 +43,10 @@ writes `/etc/sddm.conf.d/zz-steamos-autologin.conf` (only `Session=`).
 - KWallet cannot unlock under SDDM autologin (no password reaches PAM), so
   Chromium-based browsers can hang on the wallet prompt. Bazzite ships
   `[Wallet] Enabled=false` in /etc/skel and SteamOS users do the same; this
-  package does not touch user wallet settings. Alternative: autologin only into
-  Game Mode and reach Plasma through the greeter.
+  package does not touch user wallet settings. Alternatives: autologin only into
+  Game Mode and reach Plasma through the greeter, or unlock the wallet once on
+  entering Plasma (a KDE autostart that opens `kdewallet`). CachyOS's
+  `pam_systemd_loadkey` recipe only works with LUKS.
 - Package is `contrib` because `steam-installer` is in contrib.
 - `steamos-update`, `steamos-select-branch`, `jupiter-biosupdate` are ChimeraOS
   specific and shipped unchanged (they exit harmlessly elsewhere).
