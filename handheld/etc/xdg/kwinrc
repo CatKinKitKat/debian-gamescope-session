@@ -1,0 +1,4 @@
+[Wayland]
+# Debian trixie has no plasma-keyboard (Plasma 6.3); maliit-keyboard is the packaged option.
+InputMethod=/usr/share/applications/com.github.maliit.keyboard.desktop
+VirtualKeyboardEnabled=true

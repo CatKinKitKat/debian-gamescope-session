@@ -37,6 +37,7 @@ Plasma/handheld tweaks.
 | `etc/systemd/logind.conf.d/steam-deckify.conf` | `/etc/systemd/logind.conf.d/` | CachyOS-Handheld, `KillUserProcesses` removed |
 | `etc/xdg/kscreenlockerrc` | `/etc/xdg/` | CachyOS-Handheld |
 | `etc/xdg/powerdevilrc` | `/etc/xdg/` | CachyOS-Handheld |
+| `etc/xdg/kwinrc` | `/etc/xdg/` (or per-user `~/.config/kwinrc`) | CachyOS idea, but maliit-keyboard instead of plasma-keyboard |
 
 Not copied: CachyOS `kwinrc` (virtual keyboard), `kcminputrc` (pointer accel),
 `kwinrulesrc`, Decky settings and the `deck` user/autologin file. Add the first
