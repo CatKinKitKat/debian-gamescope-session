@@ -18,10 +18,16 @@ jobs:
           apt-get install -y --no-install-recommends build-essential devscripts debhelper git ca-certificates xz-utils lintian
       - uses: actions/checkout@v4
         with: {path: src}
-      - name: Fetch pinned upstream tarballs
-        run: cd src && tools/make-orig.sh ..
+      - name: Fetch pinned upstream tarballs and unpack source tree
+        run: |
+          cd src && tools/make-orig.sh .. && cd ..
+          VER=$(dpkg-parsechangelog -l src/debian/changelog -S Version | sed 's/-[^-]*$//')
+          tar xf gamescope-session_${VER}.orig.tar.xz
+          cd gamescope-session-${VER}
+          tar xf ../gamescope-session_${VER}.orig-steam.tar.xz
+          cp -a ../src/debian .
       - name: Build
-        run: cd src && dpkg-buildpackage -us -uc -b
+        run: cd gamescope-session-* && dpkg-buildpackage -us -uc -b
       - name: Lintian (informational)
         run: lintian -i --fail-on none ./*.changes || true
       - name: Collect
