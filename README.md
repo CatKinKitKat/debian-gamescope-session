@@ -52,17 +52,19 @@ writes `/etc/sddm.conf.d/zz-steamos-autologin.conf` (only `Session=`).
   specific and shipped unchanged (they exit harmlessly elsewhere).
 
 ## Licensing
-Upstream (ChimeraOS) is MIT, so  and the patches stay Expat. Original files
-here (, , , CI) are AGPL-3.0-or-later (see ).
+Upstream (ChimeraOS) is MIT, so `debian/*` and the patches stay Expat. Original files
+here (`tools/`, `handheld/`, `docs/`, CI) are AGPL-3.0-or-later (see `LICENSE`).
 
 ## Install from CI
-Download the  files from the Releases page, then
-Reading package lists....
-Needs Debian 13 (trixie) with  enabled and gamescope >= 3.14
-(trixie-backports has 3.16). For the Steam Performance tab see
+Download the `.deb` files from the Releases page, then:
+
+    sudo apt install ./gamescope-session-plus_*.deb ./gamescope-session-steam_*.deb
+
+Needs Debian 13 (trixie) with `contrib` enabled and gamescope >= 3.14
+(trixie-backports has 3.16). For the Steam Performance tab (TDP, GPU controls) see
 https://github.com/CatKinKitKat/steamos-manager-debian
 
 ## Before submitting to Debian
-1. File the ITP (), see , put the bug number in .
+1. File the ITP (`reportbug wnpp`), see `docs/ITP-draft.txt`, put the bug number in `debian/changelog`.
 2. Check wnpp for an existing RFP/ITP and whether the Debian Games Team wants it.
 3. Test on a clean trixie and sid install (autopkgtest).
