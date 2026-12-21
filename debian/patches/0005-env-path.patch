@@ -1,5 +1,5 @@
 Description: Use /usr/bin/env, which is the canonical path
-Author: gonca
+Author: Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
 Forwarded: no
 ---
 diff --git a/steam/usr/bin/steam-http-loader b/steam/usr/bin/steam-http-loader

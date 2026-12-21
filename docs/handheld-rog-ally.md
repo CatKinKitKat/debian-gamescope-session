@@ -53,8 +53,4 @@ Autologin uses our `User=` and the polkit switcher, not `deck`.
 
 ## Steam Performance tab (TDP)
 
-Steam's Quick Access > Performance tab gets its TDP and profile controls from `steamos-manager` (OpenGamingCollective fork; Bazzite and CachyOS Handheld use it). Debian has no package: build it with `tools/build-steamos-manager.sh` and install the .deb. On the Ally it matches `data/devices/rog-ally-series.toml` (RC71L) and writes `asus-armoury` `ppt_*` attributes (kernel 7.x). Tested over D-Bus: TdpLimit 15 -> ppt_pl1_spl/ppt_pl2_sppt 15, 30 restored. Not tested in the Steam UI.
-
-### Desktop (TheMachine)
-
-`desktop/usr/share/steamos-manager/devices/asus-tuf-b550m-plus-wifi.toml` is a custom device profile: Steam's TDP slider drives the RX 6700 XT's hwmon `power1_cap` (174-186 W) and the GPU performance levels are exposed. Install to `/usr/share/steamos-manager/devices/` (the daemon only reads that path) and restart `steamos-manager` (system and user). Tested over D-Bus: 180 W written to `power1_cap`, 186 W restored. Manual GPU clock logs `No such file or directory` (not investigated).
+Moved to https://github.com/CatKinKitKat/steamos-manager-debian

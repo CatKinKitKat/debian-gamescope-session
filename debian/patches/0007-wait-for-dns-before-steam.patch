@@ -2,7 +2,7 @@ Description: Wait for DNS before starting Steam
  Game Mode autologin starts Steam seconds after Wi-Fi comes up. Steam's first
  connectivity test then fails (0.0.0.0) and it stays offline until restarted.
  Wait up to 40 s for name resolution first.
-Author: gonca
+Author: Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
 Forwarded: no
 ---
 --- a/usr/share/gamescope-session-plus/gamescope-session-plus

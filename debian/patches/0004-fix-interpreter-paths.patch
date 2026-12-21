@@ -1,6 +1,6 @@
 Description: Use the canonical /bin/bash interpreter path
  Debian Policy requires #!/bin/bash, not #!/usr/bin/bash.
-Author: gonca
+Author: Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
 Forwarded: no
 ---
 diff --git a/steam/usr/bin/steamos-select-branch b/steam/usr/bin/steamos-select-branch

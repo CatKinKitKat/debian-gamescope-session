@@ -1,7 +1,7 @@
 Description: Stop and reset stale session units before starting
  Avoids leftovers from a session that was killed (idea from the CachyOS
  start-gamescope-session script).
-Author: gonca
+Author: Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
 Forwarded: no
 ---
 diff --git a/usr/bin/gamescope-session-plus b/usr/bin/gamescope-session-plus

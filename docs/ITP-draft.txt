@@ -1,6 +1,6 @@
 Package: wnpp
 Severity: wishlist
-Owner: FIXME Your Name <you@example.org>
+Owner: Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
 
 * Package name    : gamescope-session
   Version         : 0~git20260106.73d2da8-1

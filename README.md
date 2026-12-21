@@ -51,9 +51,18 @@ writes `/etc/sddm.conf.d/zz-steamos-autologin.conf` (only `Session=`).
 - `steamos-update`, `steamos-select-branch`, `jupiter-biosupdate` are ChimeraOS
   specific and shipped unchanged (they exit harmlessly elsewhere).
 
-## Before submitting (FIXME list)
-1. Replace `FIXME Your Name <you@example.org>` in `debian/control`, `changelog`, `copyright`.
-2. File the ITP (`reportbug wnpp`), see `docs/ITP-draft.txt`, put the bug number in `debian/changelog`.
-3. Push to salsa.debian.org; update `Vcs-*` in `debian/control`.
-4. Check wnpp for an existing RFP/ITP and whether the Debian Games Team wants it.
-5. Test on a clean trixie and sid install (autopkgtest).
+## Licensing
+Upstream (ChimeraOS) is MIT, so  and the patches stay Expat. Original files
+here (, , , CI) are AGPL-3.0-or-later (see ).
+
+## Install from CI
+Download the  files from the Releases page, then
+Reading package lists....
+Needs Debian 13 (trixie) with  enabled and gamescope >= 3.14
+(trixie-backports has 3.16). For the Steam Performance tab see
+https://github.com/CatKinKitKat/steamos-manager-debian
+
+## Before submitting to Debian
+1. File the ITP (), see , put the bug number in .
+2. Check wnpp for an existing RFP/ITP and whether the Debian Games Team wants it.
+3. Test on a clean trixie and sid install (autopkgtest).

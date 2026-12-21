@@ -1,13 +1,13 @@
 Source: gamescope-session
 Section: contrib/misc
 Priority: optional
-Maintainer: FIXME Your Name <you@example.org>
+Maintainer: Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.2
 Rules-Requires-Root: no
 Homepage: https://github.com/ChimeraOS/gamescope-session
-Vcs-Browser: https://salsa.debian.org/FIXME/gamescope-session
-Vcs-Git: https://salsa.debian.org/FIXME/gamescope-session.git
+Vcs-Browser: https://github.com/CatKinKitKat/debian-gamescope-session
+Vcs-Git: https://github.com/CatKinKitKat/debian-gamescope-session.git
 
 Package: gamescope-session-plus
 Architecture: all

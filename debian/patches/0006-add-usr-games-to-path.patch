@@ -2,7 +2,7 @@ Description: Add /usr/games to PATH
  Debian installs steam and gamescope in /usr/games, which is not on the
  systemd user session PATH, so "steam" was not found and Game Mode
  bounced back to the login screen.
-Author: gonca
+Author: Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
 Forwarded: not-needed
 ---
 --- a/usr/share/gamescope-session-plus/gamescope-session-plus

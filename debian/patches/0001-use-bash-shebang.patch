@@ -1,7 +1,7 @@
 Description: Use bash for gamescope-session-plus
  The script uses the bash-only builtin "declare"; Debian's /bin/sh is dash,
  so the session name came out empty and the session exited immediately.
-Author: gonca
+Author: Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
 Forwarded: no
 ---
 diff --git a/usr/bin/gamescope-session-plus b/usr/bin/gamescope-session-plus

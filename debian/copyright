@@ -12,8 +12,12 @@ Files: steam/*
 Copyright: 2023 ChimeraOS
 License: Expat
 
+Files: tools/* handheld/* docs/* README.md .github/*
+Copyright: 2026 Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
+License: AGPL-3+
+
 Files: debian/*
-Copyright: 2026 FIXME Your Name <you@example.org>
+Copyright: 2026 Gonçalo Amaro <goncalo.cand.amaro@gmail.com>
 License: Expat
 
 License: Expat
@@ -34,3 +38,12 @@ License: Expat
  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
  DEALINGS IN THE SOFTWARE.
+
+License: AGPL-3+
+ This program is free software: you can redistribute it and/or modify it under
+ the terms of the GNU Affero General Public License as published by the Free
+ Software Foundation, either version 3 of the License, or (at your option)
+ any later version.
+ .
+ On Debian systems, the full text is in /usr/share/common-licenses/AGPL-3 (see
+ the LICENSE file in the source repository).
