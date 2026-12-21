@@ -49,3 +49,8 @@ Autologin uses our `User=` and the polkit switcher, not `deck`.
   original Ally, or do we need the out-of-tree driver?
 - Is `steam-powerbuttond` available for Debian?
 - TDP control path without HHD/asusctl.
+
+
+## Steam Performance tab (TDP)
+
+Steam's Quick Access > Performance tab gets its TDP and profile controls from `steamos-manager` (OpenGamingCollective fork; Bazzite and CachyOS Handheld use it). Debian has no package: build it with `tools/build-steamos-manager.sh` and install the .deb. On the Ally it matches `data/devices/rog-ally-series.toml` (RC71L) and writes `asus-armoury` `ppt_*` attributes (kernel 7.x). Tested over D-Bus: TdpLimit 15 -> ppt_pl1_spl/ppt_pl2_sppt 15, 30 restored. Not tested in the Steam UI.

@@ -1,0 +1,12 @@
+Package: steamos-manager
+Version: 26.0.1-1~local1
+Architecture: amd64
+Maintainer: gonca <gonca@localhost>
+Depends: libc6, libglib2.0-0t64, libspeechd2, libudev1, libcap2, libmount1, libblkid1, libselinux1, dbus
+Section: games
+Priority: optional
+Homepage: https://github.com/OpenGamingCollective/steamos-manager
+Description: SteamOS Manager daemon (TDP, GPU clocks, performance profile for Steam)
+ Local build of OpenGamingCollective/steamos-manager 26.0.1 so Steam's
+ Quick Access > Performance tab gets TDP and profile controls on handhelds.
+ The sddm drop-in from upstream is intentionally not installed.

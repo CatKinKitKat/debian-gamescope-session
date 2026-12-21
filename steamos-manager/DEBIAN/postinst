@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ]; then
+  systemctl daemon-reload || true
+  systemctl enable steamos-manager.service >/dev/null 2>&1 || true
+  systemctl --global enable steamos-manager.service >/dev/null 2>&1 || true
+  systemctl restart dbus-broker.service >/dev/null 2>&1 || systemctl reload dbus.service >/dev/null 2>&1 || true
+  systemctl start steamos-manager.service || true
+fi
