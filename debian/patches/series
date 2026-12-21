@@ -3,3 +3,4 @@
 0003-clear-stale-units-before-start.patch
 0004-fix-interpreter-paths.patch
 0005-env-path.patch
+0006-add-usr-games-to-path.patch
